@@ -447,7 +447,7 @@ class TransferDialog(QDialog):
                     if geometry and not geometry.isNull():
                         geometry = geometry.clone()
                         if transform:
-                            geometry.transform(geometry and transform)
+                            geometry.transform(transform)
                         new_feature.setGeometry(geometry)
 
                 for source_name, target_name in mapping:
